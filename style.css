@@ -1,0 +1,259 @@
+/* ============================================
+   ShortLearn — Custom Styles
+   ============================================ */
+
+/* Hide scrollbar for category chips */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Glassmorphism dark header */
+.glass-dark {
+    background: rgba(5, 5, 5, 0.7);
+    backdrop-filter: blur(24px) saturate(1.4);
+    -webkit-backdrop-filter: blur(24px) saturate(1.4);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Bottom gradient overlay */
+.gradient-bottom {
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.92) 0%,
+            rgba(0, 0, 0, 0.65) 35%,
+            rgba(0, 0, 0, 0.25) 65%,
+            transparent 100%);
+}
+
+/* Skeleton shimmer animation */
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.skeleton-pulse {
+    background: linear-gradient(90deg, #161616 25%, #222222 50%, #161616 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.8s ease-in-out infinite;
+}
+
+/* YouTube player container — covers viewport, centered */
+.yt-player-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.yt-player-container iframe {
+    pointer-events: none !important;
+    border: none !important;
+    outline: none !important;
+}
+
+/* Touch overlay — lets Swiper capture all gestures */
+.slide-touch-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Swiper slide base */
+.swiper-slide {
+    overflow: hidden;
+    background: #000;
+    will-change: transform;
+}
+
+/* Category chip styles */
+.chip {
+    white-space: nowrap;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.chip:hover:not(.chip-active) {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+.chip-active {
+    background: linear-gradient(135deg, #f97316, #dc2626) !important;
+    color: white !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 12px rgba(249, 115, 22, 0.3);
+    transform: scale(1.03);
+}
+
+/* Like button active */
+.action-btn.liked .fa-heart {
+    color: #ef4444 !important;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.action-btn.liked .fa-heart::before {
+    content: "\f004";
+}
+
+/* Save button active */
+.action-btn.saved .fa-bookmark {
+    color: #f97316 !important;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.action-btn.saved .fa-bookmark::before {
+    content: "\f02e";
+}
+
+/* Toast animations */
+@keyframes toastSlideIn {
+    from {
+        transform: translateY(-16px) scale(0.96);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes toastSlideOut {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-16px) scale(0.96);
+        opacity: 0;
+    }
+}
+
+.toast-enter {
+    animation: toastSlideIn 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.toast-exit {
+    animation: toastSlideOut 0.25s ease-in forwards;
+}
+
+/* Line clamp utility */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+    outline: 2px solid #f97316;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .swiper-slide {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Search input styling overrides */
+#searchInput::placeholder {
+    transition: opacity 0.2s;
+}
+
+#searchInput:focus::placeholder {
+    opacity: 0.5;
+}
+
+/* Pulse animation for action feedback */
+@keyframes actionPulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.action-pulse {
+    animation: actionPulse 0.3s ease-out;
+}
+
+/* Video error state inside slide */
+.player-error {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    color: #555;
+    gap: 8px;
+}
+
+.player-error i {
+    font-size: 2rem;
+}
+
+.player-error span {
+    font-size: 0.75rem;
+}
+
+/* Desktop side decoration */
+@media (min-width: 431px) {
+    body {
+        background: radial-gradient(ellipse at 50% 30%, #111 0%, #000 70%);
+    }
+
+    #app {
+        border-left: 1px solid rgba(255, 255, 255, 0.04);
+        border-right: 1px solid rgba(255, 255, 255, 0.04);
+        box-shadow: 0 0 80px rgba(0, 0, 0, 0.8);
+    }
+}
+
+/* Safe area for notched phones */
+@supports (padding-top: env(safe-area-inset-top)) {
+    #topBar {
+        padding-top: env(safe-area-inset-top);
+    }
+
+    #bottomInfo {
+        padding-bottom: calc(1.5rem + env(safe-area-inset-bottom));
+    }
+}

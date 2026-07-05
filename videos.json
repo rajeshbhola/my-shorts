@@ -1,0 +1,722 @@
+[
+    {
+        "id": 1,
+        "title": "Java String Pool Explained in 60s",
+        "description": "How String immutability and the pool work internally to save memory in JVM",
+        "category": "Java",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "CodeWithHarry",
+        "duration": "0:59"
+    },
+    {
+        "id": 2,
+        "title": "HashMap Collisions & Buckets",
+        "description": "Visual walkthrough of how HashMap handles hash collisions using linked lists and trees",
+        "category": "Java",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "Tech With Tim",
+        "duration": "0:55"
+    },
+    {
+        "id": 3,
+        "title": "JVM Memory Model Quick Overview",
+        "description": "Heap, Stack, Metaspace — which goes where and why it matters for your code",
+        "category": "Java",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "Java Brains",
+        "duration": "0:58"
+    },
+    {
+        "id": 4,
+        "title": "Binary Search in 45 Seconds",
+        "description": "The divide-and-conquer algorithm that finds elements in O(log n) time",
+        "category": "DSA",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "Kunal Kushwaha",
+        "duration": "0:45"
+    },
+    {
+        "id": 5,
+        "title": "How Linked Lists Actually Work",
+        "description": "Nodes, pointers, and why linked lists beat arrays at insertions and deletions",
+        "category": "DSA",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "NeetCode",
+        "duration": "0:52"
+    },
+    {
+        "id": 6,
+        "title": "Big O Notation Made Simple",
+        "description": "O(1), O(n), O(log n), O(n²) — what they really mean for your code performance",
+        "category": "DSA",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "CS Dojo",
+        "duration": "0:58"
+    },
+    {
+        "id": 7,
+        "title": "Load Balancing Strategies",
+        "description": "Round Robin, Least Connections, IP Hash — when to use each in production systems",
+        "category": "System Design",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "Gaurav Sen",
+        "duration": "0:57"
+    },
+    {
+        "id": 8,
+        "title": "CAP Theorem in 60 Seconds",
+        "description": "Consistency, Availability, Partition Tolerance — pick two, but which two?",
+        "category": "System Design",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "Alex Xu",
+        "duration": "0:55"
+    },
+    {
+        "id": 9,
+        "title": "Spring Boot Auto Configuration",
+        "description": "How @SpringBootApplication magically configures your app with sensible defaults",
+        "category": "Spring Boot",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "Telusko",
+        "duration": "0:56"
+    },
+    {
+        "id": 10,
+        "title": "Dependency Injection Explained Fast",
+        "description": "IoC container, @Autowired, @Component — the core of Spring in under a minute",
+        "category": "Spring Boot",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "Amigoscode",
+        "duration": "0:54"
+    },
+    {
+        "id": 11,
+        "title": "Microservices vs Monolith",
+        "description": "When to split your monolith and when to keep it simple — a practical comparison",
+        "category": "Microservices",
+        "youtubeId": "plKQoLPgJeE",
+        "author": "Dan Vega",
+        "duration": "0:58"
+    },
+    {
+        "id": 12,
+        "title": "Service Discovery with Eureka",
+        "description": "How microservices find each other dynamically without hardcoding URLs",
+        "category": "Microservices",
+        "youtubeId": "lMkSgmJre2U",
+        "author": "Java Techie",
+        "duration": "0:55"
+    },
+    {
+        "id": 13,
+        "title": "Kafka Topics & Partitions",
+        "description": "How Kafka scales horizontally using partitions and why ordering matters",
+        "category": "Kafka",
+        "youtubeId": "pKxPzTfIoeM",
+        "author": "Confluent",
+        "duration": "0:57"
+    },
+    {
+        "id": 14,
+        "title": "Producers, Consumers & Consumer Groups",
+        "description": "The core Kafka messaging model — how data flows from producer to consumer groups",
+        "category": "Kafka",
+        "youtubeId": "PzN3bFQPVWM",
+        "author": "Kafka Tutorials",
+        "duration": "0:53"
+    },
+    {
+        "id": 15,
+        "title": "SQL Indexes Under the Hood",
+        "description": "B-Tree indexes, how they speed up queries, and when they actually slow things down",
+        "category": "SQL",
+        "youtubeId": "z6aRrVp8J8Y",
+        "author": "UsefulSQL",
+        "duration": "0:59"
+    },
+    {
+        "id": 16,
+        "title": "JOIN Types Visualized",
+        "description": "INNER, LEFT, RIGHT, FULL OUTER — see exactly what each JOIN returns with a diagram",
+        "category": "SQL",
+        "youtubeId": "Kn0E7r9R5MI",
+        "author": "Programmer Mo",
+        "duration": "0:50"
+    },
+    {
+        "id": 17,
+        "title": "Docker Containers vs VMs",
+        "description": "Why containers are lighter, faster, and more portable than virtual machines",
+        "category": "Docker",
+        "youtubeId": "Gjnup-PuquQ",
+        "author": "TechWorld with Nana",
+        "duration": "0:56"
+    },
+    {
+        "id": 18,
+        "title": "Dockerfile Best Practices",
+        "description": "Multi-stage builds, layer caching, and how to keep your images small and secure",
+        "category": "Docker",
+        "youtubeId": "HGaiPH1Jh0I",
+        "author": "Nana",
+        "duration": "0:58"
+    },
+    {
+        "id": 19,
+        "title": "Kubernetes Pods Explained",
+        "description": "The smallest deployable unit in K8s — what pods are and why they exist",
+        "category": "Kubernetes",
+        "youtubeId": "X48VuDVv0do",
+        "author": "Kubernetes",
+        "duration": "0:55"
+    },
+    {
+        "id": 20,
+        "title": "Services & Ingress in K8s",
+        "description": "ClusterIP, NodePort, LoadBalancer — how traffic reaches your pods",
+        "category": "Kubernetes",
+        "youtubeId": "s0SvgVv0Q0E",
+        "author": "Nana",
+        "duration": "0:57"
+    },
+    {
+        "id": 21,
+        "title": "S3 Bucket Essentials",
+        "description": "Object storage fundamentals — buckets, objects, permissions, and lifecycle rules",
+        "category": "AWS",
+        "youtubeId": "B1Q5epuIZHQ",
+        "author": "FreeCodeCamp",
+        "duration": "0:58"
+    },
+    {
+        "id": 22,
+        "title": "EC2, Lambda & Fargate Compared",
+        "description": "Three ways to run code in AWS — when to pick each one for your workload",
+        "category": "AWS",
+        "youtubeId": "FJRfH6cQP30",
+        "author": "AWS",
+        "duration": "0:54"
+    },
+    {
+        "id": 23,
+        "title": "Redis as a Cache Layer",
+        "description": "How Redis accelerates your app by caching frequent queries with TTL strategies",
+        "category": "Redis",
+        "youtubeId": "jS03wmJPNRo",
+        "author": "Redis",
+        "duration": "0:56"
+    },
+    {
+        "id": 24,
+        "title": "Redis Data Types You Should Know",
+        "description": "Strings, Hashes, Lists, Sets, Sorted Sets — pick the right one for your use case",
+        "category": "Redis",
+        "youtubeId": "qI40oHsGDIY",
+        "author": "Let's Code",
+        "duration": "0:53"
+    },
+    {
+        "id": 25,
+        "title": "Git Rebase vs Merge",
+        "description": "Two ways to integrate branches — when rebase keeps history clean and when merge is safer",
+        "category": "Git",
+        "youtubeId": "Q9H7sGjG4yE",
+        "author": "Traversy Media",
+        "duration": "0:57"
+    },
+    {
+        "id": 26,
+        "title": "Git Stash, Cherry-Pick & Reset",
+        "description": "Three powerful commands that save time when juggling changes across branches",
+        "category": "Git",
+        "youtubeId": "WfpVp1SsPEI",
+        "author": "Atlassian",
+        "duration": "0:52"
+    },
+    {
+        "id": 27,
+        "title": "Linux Permissions Crash Course",
+        "description": "chmod, chown, rwx octal notation — understand who can do what on your files",
+        "category": "Linux",
+        "youtubeId": "ISf9TnMJhVU",
+        "author": "HackerSploit",
+        "duration": "0:58"
+    },
+    {
+        "id": 28,
+        "title": "Essential Linux Commands",
+        "description": "grep, awk, sed, find, xargs — the power tools every developer should know",
+        "category": "Linux",
+        "youtubeId": "bWJ5E3GmOBc",
+        "author": "NetworkChuck",
+        "duration": "0:55"
+    },
+    {
+        "id": 29,
+        "title": "JavaScript Closures Simplified",
+        "description": "How functions remember their lexical scope — the concept that confuses everyone at first",
+        "category": "JavaScript",
+        "youtubeId": "CiqxmVqR5vI",
+        "author": "Fireship",
+        "duration": "0:58"
+    },
+    {
+        "id": 30,
+        "title": "Event Loop in 60 Seconds",
+        "description": "Call stack, callback queue, microtasks — how JS handles async without threads",
+        "category": "JavaScript",
+        "youtubeId": "8aGhZQkoFbQ",
+        "author": "JS Conf",
+        "duration": "0:56"
+    },
+    {
+        "id": 31,
+        "title": "React useState Deep Dive",
+        "description": "Why setState is asynchronous, batched updates, and the functional updater pattern",
+        "category": "React",
+        "youtubeId": "OZc5X2bJ9CQ",
+        "author": "Web Dev Simplified",
+        "duration": "0:57"
+    },
+    {
+        "id": 32,
+        "title": "useEffect Cleanup Function",
+        "description": "Preventing memory leaks by cleaning up subscriptions, timers, and event listeners",
+        "category": "React",
+        "youtubeId": "k0j9bYmq0N0",
+        "author": "Fireship",
+        "duration": "0:52"
+    },
+    {
+        "id": 33,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "ZNe_-Z1qxp8",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 34,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "i53fUDFy19U",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 35,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "zgTxuSnVn4g",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 36,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "-g7oY06n5C8",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 37,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "WkZF3uOA9hA",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 38,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "sXs2wqpoFDE",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 39,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "EAE3lPYdoq8",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 40,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "USoj821B-3M",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 41,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "czrQeV5ovSQ",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 42,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "HrAhjRfVP5Q",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 43,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "9e3aEapI4B0",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 44,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "zLk6_xjaLrI",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 45,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "ERq3DMDaT2Y",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 46,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "q5EuaH5n65g",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 47,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "nNmsahCPE9k",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 48,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "TQkXONpJ3Rg",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 49,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "Z2yOZKjGUjs",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 50,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "enUeUmY4TdQ",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 51,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "n6PTWwkXX7Y",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 52,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "Y5RSvfH_RAQ",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 53,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "nfhkV2MrGbs",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 54,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "E5Orh8GI1Z8",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 55,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "ppLigfPXdnA",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 56,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "SSBGkD7YPeM",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 57,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "_zqbPNmkxqs",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 58,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "4nbqPLV8Sh0",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 59,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "6oEA9XRaOnk",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 60,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "Q06kGqyY9B8",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 61,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "20gOHclBO9g",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 62,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "tnJ_0cnhg5Q",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 63,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "Ux_RvBNau3w",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 64,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "bdA4l8YQs3I",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 65,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "VLRzyHEJSQs",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 66,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "iJbcVL8NCv0",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 67,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "-pS-LUWMU1Y",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 68,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "EwUQ_sk5tQo",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 69,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "p_NSLrJM--Y",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 70,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "sJlXbQvgU-4",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 71,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "RtmeqfsfoXs",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 72,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "gnrHC-SnHEk",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 73,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "6tTruaem-bw",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 74,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "Cb4tr78qdZc",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 75,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "3oXTQA-On1w",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 76,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "82hmcwtM_JA",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 77,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "J556rmDhh50",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 78,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "_leDdcjP7S0",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 79,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "_qPuzU36nOg",
+        "author": "Java",
+        "duration": "0:59"
+    },
+    {
+        "id": 80,
+        "title": "Java Programming Short",
+        "description": "Java concepts",
+        "category": "Java",
+        "youtubeId": "g_C_RADHd-g",
+        "author": "Java",
+        "duration": "0:59"
+    }
+]

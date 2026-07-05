@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>ShortLearn — Learn Code in 60 Seconds</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Swiper.js -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+        rel="stylesheet">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Space Grotesk', 'sans-serif'],
+                        body: ['DM Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa',
+                            300: '#fdba74', 400: '#fb923c', 500: '#f97316',
+                            600: '#ea580c', 700: '#c2410c',
+                        },
+                        surface: { 950: '#050505', 900: '#0a0a0a', 800: '#111111', 700: '#1a1a1a', 600: '#242424' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-black font-body text-white overflow-hidden select-none sm:flex sm:items-center sm:justify-center">
+
+    <div id="app"
+        class="mx-auto w-full h-[100dvh] sm:h-[90vh] sm:w-auto sm:aspect-[9/16] sm:rounded-[2.5rem] relative overflow-hidden bg-surface-900 flex flex-col border-x sm:border border-white/10 sm:shadow-2xl">
+
+        <!-- Skeleton Loading -->
+        <div id="skeleton" class="absolute inset-0 z-50 bg-surface-900 flex flex-col transition-opacity duration-500">
+            <div class="p-4 space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-lg skeleton-pulse"></div>
+                    <div class="w-28 h-5 rounded skeleton-pulse"></div>
+                    <div class="flex-1"></div>
+                    <div class="w-8 h-8 rounded-full skeleton-pulse"></div>
+                </div>
+                <div class="flex gap-2 overflow-hidden">
+                    <div class="w-14 h-7 rounded-full skeleton-pulse shrink-0"></div>
+                    <div class="w-16 h-7 rounded-full skeleton-pulse shrink-0"></div>
+                    <div class="w-12 h-7 rounded-full skeleton-pulse shrink-0"></div>
+                    <div class="w-20 h-7 rounded-full skeleton-pulse shrink-0"></div>
+                    <div class="w-14 h-7 rounded-full skeleton-pulse shrink-0"></div>
+                    <div class="w-18 h-7 rounded-full skeleton-pulse shrink-0"></div>
+                </div>
+            </div>
+            <div class="flex-1 flex items-center justify-center">
+                <div class="w-[80%] aspect-[9/16] rounded-2xl skeleton-pulse"></div>
+            </div>
+            <div class="p-4 space-y-2 pb-8">
+                <div class="w-3/4 h-4 rounded skeleton-pulse"></div>
+                <div class="w-1/2 h-3 rounded skeleton-pulse"></div>
+                <div class="w-2/3 h-3 rounded skeleton-pulse"></div>
+                <div class="flex justify-between mt-2">
+                    <div class="w-20 h-6 rounded-full skeleton-pulse"></div>
+                    <div class="w-12 h-4 rounded skeleton-pulse"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Bar -->
+        <header id="topBar" class="absolute top-0 left-0 right-0 z-30 glass-dark opacity-0 transition-opacity duration-700">
+            <div class="flex items-center gap-2.5 px-3 pt-3 pb-2">
+                <div class="flex items-center gap-2 shrink-0">
+                    <div
+                        class="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-400 to-brand-700 flex items-center justify-center shadow-lg shadow-brand-500/20">
+                        <i class="fas fa-bolt text-white text-sm"></i>
+                    </div>
+                    <span class="font-display font-bold text-base tracking-tight">ShortLearn</span>
+                </div>
+                <div class="flex-1"></div>
+                <button id="randomBtn"
+                    class="shrink-0 w-8 h-8 rounded-full bg-white/8 border border-white/6 flex items-center justify-center hover:bg-brand-500/20 hover:border-brand-500/30 active:scale-90 transition-all duration-200"
+                    title="Random category (R)" aria-label="Random category">
+                    <i class="fas fa-shuffle text-[11px] text-gray-400"></i>
+                </button>
+            </div>
+            <div id="categoryChips" class="flex gap-1.5 px-3 pb-2.5 overflow-x-auto scrollbar-hide" role="tablist"
+                aria-label="Video categories"></div>
+        </header>
+
+        <!-- Swiper -->
+        <div id="swiperContainer" class="swiper flex-1 w-full opacity-0 transition-opacity duration-700 relative">
+            <div class="swiper-wrapper"></div>
+        </div>
+
+        <!-- Play/Pause Overlay -->
+        <div id="playPauseOverlay"
+            class="absolute inset-0 z-[15] flex items-center justify-center pointer-events-none opacity-0 transition-opacity duration-300">
+            <div class="w-16 h-16 rounded-full bg-black/40 backdrop-blur-sm flex items-center justify-center">
+                <i id="playPauseIcon" class="fas fa-play text-2xl text-white/90"></i>
+            </div>
+        </div>
+
+
+
+        <!-- Bottom Info -->
+        <div id="bottomInfo"
+            class="absolute bottom-0 left-0 right-0 z-20 gradient-bottom px-4 pb-6 pt-20 opacity-0 transition-opacity duration-700">
+            <h3 id="videoTitle" class="font-display font-semibold text-[15px] leading-snug mb-2 line-clamp-2"></h3>
+            <div class="flex items-center justify-between">
+                <span id="videoCategory"
+                    class="text-[11px] font-semibold text-brand-400 bg-brand-500/10 border border-brand-500/15 px-2.5 py-1 rounded-full"></span>
+                <div class="flex items-center gap-2.5">
+                    <span id="videoCounter" class="text-[11px] text-gray-600 font-mono tracking-wide"></span>
+                    <button id="shareBtn"
+                        class="w-7 h-7 rounded-full bg-white/8 border border-white/6 flex items-center justify-center hover:bg-white/15 active:scale-90 transition-all duration-200"
+                        aria-label="Share video">
+                        <i class="fas fa-share text-[11px] text-gray-400"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Swipe Indicator -->
+        <div id="swipeIndicator"
+            class="absolute bottom-28 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-0.5 opacity-0 transition-opacity duration-1000 pointer-events-none">
+            <i class="fas fa-chevron-up text-white/30 text-xs animate-bounce"></i>
+            <span class="text-[9px] text-white/20 font-medium tracking-wider uppercase">Swipe up</span>
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState"
+            class="absolute inset-0 z-40 bg-surface-900 hidden flex-col items-center justify-center px-8">
+            <div
+                class="w-20 h-20 rounded-2xl bg-surface-700/60 border border-white/5 flex items-center justify-center mb-5">
+                <i class="fas fa-video-slash text-3xl text-gray-600"></i>
+            </div>
+            <h3 class="font-display font-semibold text-lg text-gray-300 mb-2">No videos found</h3>
+            <p class="text-sm text-gray-500 text-center leading-relaxed">Try a different search term or select another
+                category</p>
+            <button id="emptyResetBtn"
+                class="mt-5 px-5 py-2 rounded-full bg-white/8 border border-white/10 text-sm text-gray-300 hover:bg-white/12 active:scale-95 transition-all duration-200">
+                <i class="fas fa-arrow-left mr-2 text-xs"></i>Go back
+            </button>
+        </div>
+
+        <!-- Toast Container -->
+        <div id="toastContainer" class="absolute top-20 left-3 right-3 z-[60] flex flex-col gap-2 pointer-events-none">
+        </div>
+
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- App -->
+    <script src="app.js"></script>
+</body>
+
+</html>
