@@ -47,6 +47,7 @@ const dom = {
     skeleton: $('#skeleton'),
     topBar: $('#topBar'),
     chips: $('#categoryChips'),
+    desktopCats: $('#desktopCategories'),
     randomBtn: $('#randomBtn'),
     swiperEl: $('#swiperContainer'),
     wrapper: $('.swiper-wrapper'),
@@ -112,6 +113,8 @@ function filterVideos() {
 // ── Category Rendering ───────────────────────
 function renderCategories() {
     const cats = ['All', ...state.categories];
+    
+    // Mobile chips
     dom.chips.innerHTML = cats.map(c => `
         <button class="chip shrink-0 px-3.5 py-1.5 rounded-full text-[11px] font-semibold border border-white/8 bg-white/5 text-gray-400 ${state.selectedCat === c ? 'chip-active' : ''}"
             data-cat="${c}" role="tab" aria-selected="${state.selectedCat === c}">${c}</button>
@@ -121,10 +124,32 @@ function renderCategories() {
         el.addEventListener('click', () => selectCategory(el.dataset.cat));
     });
 
+    // Desktop chips
+    if (dom.desktopCats) {
+        dom.desktopCats.innerHTML = cats.map(c => `
+            <button class="desktop-chip text-left px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 border border-transparent ${state.selectedCat === c ? 'bg-gradient-to-r from-brand-500/20 to-brand-600/10 text-brand-400 border-brand-500/20 shadow-inner' : 'text-gray-400 hover:bg-white/5 hover:text-white'}"
+                data-cat="${c}" role="tab" aria-selected="${state.selectedCat === c}">
+                <div class="flex items-center gap-3">
+                    <i class="fas ${c === 'All' ? 'fa-layer-group' : 'fa-hashtag'} ${state.selectedCat === c ? 'text-brand-500' : 'opacity-50'}"></i>
+                    <span>${c}</span>
+                </div>
+            </button>
+        `).join('');
+
+        dom.desktopCats.querySelectorAll('.desktop-chip').forEach(el => {
+            el.addEventListener('click', () => selectCategory(el.dataset.cat));
+        });
+    }
+
     // Scroll active chip into view
     requestAnimationFrame(() => {
         const active = dom.chips.querySelector('.chip-active');
         if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        
+        if (dom.desktopCats) {
+            const activeDesktop = dom.desktopCats.querySelector('[aria-selected="true"]');
+            if (activeDesktop) activeDesktop.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
     });
 }
 

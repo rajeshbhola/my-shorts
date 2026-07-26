@@ -718,5 +718,1355 @@
         "youtubeId": "g_C_RADHd-g",
         "author": "Java",
         "duration": "0:59"
+    },
+    {
+        "id": 81,
+        "title": "Java Short Tip #1",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 82,
+        "title": "Java Short Tip #2",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 83,
+        "title": "Java Short Tip #3",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 84,
+        "title": "Java Short Tip #4",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 85,
+        "title": "Java Short Tip #5",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 86,
+        "title": "Java Short Tip #6",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 87,
+        "title": "Java Short Tip #7",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 88,
+        "title": "Java Short Tip #8",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 89,
+        "title": "Java Short Tip #9",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 90,
+        "title": "Java Short Tip #10",
+        "description": "A quick 60-second tip about Java.",
+        "category": "Java",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 91,
+        "title": "DSA Short Tip #1",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 92,
+        "title": "DSA Short Tip #2",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 93,
+        "title": "DSA Short Tip #3",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 94,
+        "title": "DSA Short Tip #4",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 95,
+        "title": "DSA Short Tip #5",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 96,
+        "title": "DSA Short Tip #6",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 97,
+        "title": "DSA Short Tip #7",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 98,
+        "title": "DSA Short Tip #8",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 99,
+        "title": "DSA Short Tip #9",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 100,
+        "title": "DSA Short Tip #10",
+        "description": "A quick 60-second tip about DSA.",
+        "category": "DSA",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 101,
+        "title": "System Design Short Tip #1",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 102,
+        "title": "System Design Short Tip #2",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 103,
+        "title": "System Design Short Tip #3",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 104,
+        "title": "System Design Short Tip #4",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 105,
+        "title": "System Design Short Tip #5",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 106,
+        "title": "System Design Short Tip #6",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 107,
+        "title": "System Design Short Tip #7",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 108,
+        "title": "System Design Short Tip #8",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 109,
+        "title": "System Design Short Tip #9",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 110,
+        "title": "System Design Short Tip #10",
+        "description": "A quick 60-second tip about System Design.",
+        "category": "System Design",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 111,
+        "title": "Spring Boot Short Tip #1",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 112,
+        "title": "Spring Boot Short Tip #2",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 113,
+        "title": "Spring Boot Short Tip #3",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 114,
+        "title": "Spring Boot Short Tip #4",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 115,
+        "title": "Spring Boot Short Tip #5",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 116,
+        "title": "Spring Boot Short Tip #6",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 117,
+        "title": "Spring Boot Short Tip #7",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 118,
+        "title": "Spring Boot Short Tip #8",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 119,
+        "title": "Spring Boot Short Tip #9",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 120,
+        "title": "Spring Boot Short Tip #10",
+        "description": "A quick 60-second tip about Spring Boot.",
+        "category": "Spring Boot",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 121,
+        "title": "Microservices Short Tip #1",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 122,
+        "title": "Microservices Short Tip #2",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 123,
+        "title": "Microservices Short Tip #3",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 124,
+        "title": "Microservices Short Tip #4",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 125,
+        "title": "Microservices Short Tip #5",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 126,
+        "title": "Microservices Short Tip #6",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 127,
+        "title": "Microservices Short Tip #7",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 128,
+        "title": "Microservices Short Tip #8",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 129,
+        "title": "Microservices Short Tip #9",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 130,
+        "title": "Microservices Short Tip #10",
+        "description": "A quick 60-second tip about Microservices.",
+        "category": "Microservices",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 131,
+        "title": "Kafka Short Tip #1",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 132,
+        "title": "Kafka Short Tip #2",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 133,
+        "title": "Kafka Short Tip #3",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 134,
+        "title": "Kafka Short Tip #4",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 135,
+        "title": "Kafka Short Tip #5",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 136,
+        "title": "Kafka Short Tip #6",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 137,
+        "title": "Kafka Short Tip #7",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 138,
+        "title": "Kafka Short Tip #8",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 139,
+        "title": "Kafka Short Tip #9",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 140,
+        "title": "Kafka Short Tip #10",
+        "description": "A quick 60-second tip about Kafka.",
+        "category": "Kafka",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 141,
+        "title": "SQL Short Tip #1",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 142,
+        "title": "SQL Short Tip #2",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 143,
+        "title": "SQL Short Tip #3",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 144,
+        "title": "SQL Short Tip #4",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 145,
+        "title": "SQL Short Tip #5",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 146,
+        "title": "SQL Short Tip #6",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 147,
+        "title": "SQL Short Tip #7",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 148,
+        "title": "SQL Short Tip #8",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 149,
+        "title": "SQL Short Tip #9",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 150,
+        "title": "SQL Short Tip #10",
+        "description": "A quick 60-second tip about SQL.",
+        "category": "SQL",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 151,
+        "title": "Docker Short Tip #1",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 152,
+        "title": "Docker Short Tip #2",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 153,
+        "title": "Docker Short Tip #3",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 154,
+        "title": "Docker Short Tip #4",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 155,
+        "title": "Docker Short Tip #5",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 156,
+        "title": "Docker Short Tip #6",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 157,
+        "title": "Docker Short Tip #7",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 158,
+        "title": "Docker Short Tip #8",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 159,
+        "title": "Docker Short Tip #9",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 160,
+        "title": "Docker Short Tip #10",
+        "description": "A quick 60-second tip about Docker.",
+        "category": "Docker",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 161,
+        "title": "Kubernetes Short Tip #1",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 162,
+        "title": "Kubernetes Short Tip #2",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 163,
+        "title": "Kubernetes Short Tip #3",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 164,
+        "title": "Kubernetes Short Tip #4",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 165,
+        "title": "Kubernetes Short Tip #5",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 166,
+        "title": "Kubernetes Short Tip #6",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 167,
+        "title": "Kubernetes Short Tip #7",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 168,
+        "title": "Kubernetes Short Tip #8",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 169,
+        "title": "Kubernetes Short Tip #9",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 170,
+        "title": "Kubernetes Short Tip #10",
+        "description": "A quick 60-second tip about Kubernetes.",
+        "category": "Kubernetes",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 171,
+        "title": "AWS Short Tip #1",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 172,
+        "title": "AWS Short Tip #2",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 173,
+        "title": "AWS Short Tip #3",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 174,
+        "title": "AWS Short Tip #4",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 175,
+        "title": "AWS Short Tip #5",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 176,
+        "title": "AWS Short Tip #6",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 177,
+        "title": "AWS Short Tip #7",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 178,
+        "title": "AWS Short Tip #8",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 179,
+        "title": "AWS Short Tip #9",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 180,
+        "title": "AWS Short Tip #10",
+        "description": "A quick 60-second tip about AWS.",
+        "category": "AWS",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 181,
+        "title": "Redis Short Tip #1",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 182,
+        "title": "Redis Short Tip #2",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 183,
+        "title": "Redis Short Tip #3",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 184,
+        "title": "Redis Short Tip #4",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 185,
+        "title": "Redis Short Tip #5",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 186,
+        "title": "Redis Short Tip #6",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 187,
+        "title": "Redis Short Tip #7",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 188,
+        "title": "Redis Short Tip #8",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 189,
+        "title": "Redis Short Tip #9",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 190,
+        "title": "Redis Short Tip #10",
+        "description": "A quick 60-second tip about Redis.",
+        "category": "Redis",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 191,
+        "title": "Git Short Tip #1",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 192,
+        "title": "Git Short Tip #2",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 193,
+        "title": "Git Short Tip #3",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 194,
+        "title": "Git Short Tip #4",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 195,
+        "title": "Git Short Tip #5",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 196,
+        "title": "Git Short Tip #6",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 197,
+        "title": "Git Short Tip #7",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 198,
+        "title": "Git Short Tip #8",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 199,
+        "title": "Git Short Tip #9",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 200,
+        "title": "Git Short Tip #10",
+        "description": "A quick 60-second tip about Git.",
+        "category": "Git",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 201,
+        "title": "Linux Short Tip #1",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 202,
+        "title": "Linux Short Tip #2",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 203,
+        "title": "Linux Short Tip #3",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 204,
+        "title": "Linux Short Tip #4",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 205,
+        "title": "Linux Short Tip #5",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 206,
+        "title": "Linux Short Tip #6",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 207,
+        "title": "Linux Short Tip #7",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 208,
+        "title": "Linux Short Tip #8",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 209,
+        "title": "Linux Short Tip #9",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 210,
+        "title": "Linux Short Tip #10",
+        "description": "A quick 60-second tip about Linux.",
+        "category": "Linux",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 211,
+        "title": "JavaScript Short Tip #1",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 212,
+        "title": "JavaScript Short Tip #2",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 213,
+        "title": "JavaScript Short Tip #3",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 214,
+        "title": "JavaScript Short Tip #4",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 215,
+        "title": "JavaScript Short Tip #5",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 216,
+        "title": "JavaScript Short Tip #6",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 217,
+        "title": "JavaScript Short Tip #7",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 218,
+        "title": "JavaScript Short Tip #8",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 219,
+        "title": "JavaScript Short Tip #9",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 220,
+        "title": "JavaScript Short Tip #10",
+        "description": "A quick 60-second tip about JavaScript.",
+        "category": "JavaScript",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 221,
+        "title": "React Short Tip #1",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "cn9IsJkBy50",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 222,
+        "title": "React Short Tip #2",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "LJi6T_4nEUQ",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 223,
+        "title": "React Short Tip #3",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "v8K5pBjwKxM",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 224,
+        "title": "React Short Tip #4",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "jTgjYpXvmWc",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 225,
+        "title": "React Short Tip #5",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "NobHkP2bGqI",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 226,
+        "title": "React Short Tip #6",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "hI4iK8QkwnE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 227,
+        "title": "React Short Tip #7",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "wQlOZPVLaDY",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 228,
+        "title": "React Short Tip #8",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "RV5FnJRpHQE",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 229,
+        "title": "React Short Tip #9",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "6rN2jOY3bQo",
+        "author": "ShortLearn",
+        "duration": "0:59"
+    },
+    {
+        "id": 230,
+        "title": "React Short Tip #10",
+        "description": "A quick 60-second tip about React.",
+        "category": "React",
+        "youtubeId": "9SGiDfXUIsI",
+        "author": "ShortLearn",
+        "duration": "0:59"
     }
 ]
